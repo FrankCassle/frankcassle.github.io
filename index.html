@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Video Sender</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Video Sender</h1>
+      <div id="connection-status" class="status offline">Connecting…</div>
+    </header>
+
+    <main>
+      <div class="input-group">
+        <label for="video-url">Video URL (direct MP4 / WebM / etc.)</label>
+        <input
+          type="url"
+          id="video-url"
+          placeholder="https://example.com/video.mp4"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="button-row">
+        <button id="send-btn" class="btn primary">Send Video</button>
+        <button id="clear-btn" class="btn secondary">Clear Media</button>
+      </div>
+
+      <div id="current-status" class="current-status">
+        <span class="label">Current media:</span>
+        <span id="current-url">None</span>
+      </div>
+
+      <div id="message" class="message"></div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
